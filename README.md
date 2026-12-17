@@ -1,6 +1,6 @@
 # Que es y para quien va?
 ## Cómo baja los archivos alguien que no conoce Git? En GitHub: botón
-[texto](https://www.google.com)
+[Pagina](https://www.google.com)
 **¿Qué hace después, paso a paso, y qué debería ver?**
 
 Escribe «pendiente». Lo completas en el lab 24.
